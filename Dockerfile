@@ -10,7 +10,7 @@ RUN cargo build --locked --release --manifest-path signal/Cargo.toml \
 FROM docker.io/library/ubuntu:24.04 AS builder
 # Install native build dependencies from the same Linen release Lake uses.
 # Liaison imports PostgreSQL, crypto/JOSE, and zlib for bounded Git packs.
-ARG LINEN_REF=bcfec9a81d6e738ecb273f89e2102b4712d8e160
+ARG LINEN_REF=27c84c20b99f7b87b01a86c203c36e4f42323cee
 ADD https://raw.githubusercontent.com/typednotes/linen/${LINEN_REF}/ci/native-deps/apt.txt /tmp/linen-apt.txt
 RUN apt-get update && apt-get install -y --no-install-recommends \
       $(sed 's/#.*//' /tmp/linen-apt.txt) \
