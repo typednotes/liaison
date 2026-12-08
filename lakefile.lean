@@ -1,7 +1,7 @@
 import Lake
 open System Lake DSL
 
-require linen from git "https://github.com/typednotes/linen" @ "bcfec9a81d6e738ecb273f89e2102b4712d8e160"
+require linen from git "https://github.com/typednotes/linen" @ "27c84c20b99f7b87b01a86c203c36e4f42323cee"
 
 package liaison where
   version := v!"0.8.2"
