@@ -34,7 +34,7 @@ It implements the service described in
 [`docs/services/broker.md`](https://github.com/typednotes/typednotes/blob/main/docs/services/broker.md) and [`docs/services/ledger.md`](https://github.com/typednotes/typednotes/blob/main/docs/services/ledger.md), and is built on
 [`linen`](https://github.com/typednotes/linen/tree/main).
 
-**Liaison 0.8.2** uses Linen 5.4.0.
+**Liaison 0.8.3** uses Linen 5.4.0.
 
 **Liaison 0.8.0** adds background OAuth refresh, an operator credential status
 page, and OS keychain and OpenBao storage modes. See the

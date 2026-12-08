@@ -4,7 +4,7 @@ open System Lake DSL
 require linen from git "https://github.com/typednotes/linen" @ "27c84c20b99f7b87b01a86c203c36e4f42323cee"
 
 package liaison where
-  version := v!"0.8.2"
+  version := v!"0.8.3"
   testDriver := "LiaisonTest"
 
 target paired.o pkg : FilePath := do
