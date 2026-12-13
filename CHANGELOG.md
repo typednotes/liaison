@@ -7,6 +7,12 @@ Releases before 0.7.1 are described in their git tags and in `docs/release-*.md`
 
 ## [Unreleased]
 
+## [0.8.5] — 2026-12-14
+
+### Changed
+
+- Build with [Linen 6.1.0](https://github.com/typednotes/linen/tree/v6.1.0).
+
 ## [0.8.4] — 2026-12-10
 
 ### Changed
