@@ -7,6 +7,10 @@ Releases before 0.7.1 are described in their git tags and in `docs/release-*.md`
 
 ## [Unreleased]
 
+### Added
+
+- Root `run.sh` menu and `run.toml` defaults for building and testing Liaison.
+
 ## [0.8.5] — 2026-12-14
 
 ### Changed
