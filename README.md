@@ -231,6 +231,9 @@ caller ◀── 200 {status, headers, body} or {error} ─┘
 
 ## Quick start
 
+Use `./run.sh` for the project task menu or `./run.sh --help` for commands
+and defaults from [`run.toml`](run.toml).
+
 ### Build
 
 ```sh

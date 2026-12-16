@@ -1,0 +1,13 @@
+# Project tasks. Use single-line literal strings. Inline comments appear in help.
+[build]
+default = 'strict'
+strict = 'lake build --wfail' # Build the Lean library and broker executable.
+
+[test]
+default = 'lean'
+lean = 'LIAISON_ROOT_KEY=$(openssl rand -hex 32) lake test' # Lean tests with a disposable root key.
+release-gate = 'bash ci/test-require-main-ci.sh' # Offline release gate regressions.
+paired = 'cargo test --locked --manifest-path native/paired/Cargo.toml' # Native paired transport tests.
+
+[examples]
+unavailable = 'No standalone example is checked in. See README.md for starting a configured broker.'
